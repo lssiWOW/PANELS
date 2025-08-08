@@ -56,9 +56,9 @@ function main_menu {
       "${YELLOW}============================${NC}" \
       "${GREEN}${BOLD}         Main Menu         ${NC}" \
       "${YELLOW}============================${NC}" \
-      "${CYAN}1) Install Panel${NC}" \
-      "${CYAN}2) 24/7 Run${NC}" \
-      "${CYAN}3) Tunnel Create${NC}" \
+      "${CYAN}1) Install Panels${NC}" \
+      "${CYAN}2) 24/7 Service${NC}" \
+      "${CYAN}3) Tunnel Service${NC}" \
       "${CYAN}4) Exit${NC}" \
       "${YELLOW}============================${NC}" \
       ""
@@ -83,8 +83,8 @@ function panel_menu {
       "${GREEN}${BOLD}      Select Panel Type      ${NC}" \
       "${YELLOW}==============================${NC}" \
       "${CYAN}1) Puffer Panel${NC}" \
-      "${CYAN}2) Draco${NC}" \
-      "${CYAN}3) Skyport${NC}" \
+      "${CYAN}2) Draco Panel${NC}" \
+      "${CYAN}3) Skyport Panel(recommended)${NC}" \
       "${CYAN}4) Back${NC}" \
       "${YELLOW}==============================${NC}" \
       ""
